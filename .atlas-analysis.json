@@ -1,0 +1,118 @@
+{
+  "projectType": "ai-ml",
+  "projectName": "Arrows",
+  "projectDescription": "AI-powered threat modeling agent that analyzes applications using STRIDE methodology to identify security vulnerabilities",
+  "theme": "aspen",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#6D28D9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/stride-methodology",
+              "concepts/threat-modeling",
+              "concepts/analysis-modes"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/description-analysis",
+              "guides/whitebox-analysis",
+              "guides/llm-configuration",
+              "guides/web-interface"
+            ]
+          },
+          {
+            "group": "STRIDE Analysis",
+            "pages": [
+              "stride/overview",
+              "stride/spoofing",
+              "stride/tampering",
+              "stride/repudiation",
+              "stride/information-disclosure",
+              "stride/denial-of-service",
+              "stride/elevation-of-privilege"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Functions",
+            "pages": [
+              "api/perform-textual-analysis",
+              "api/perform-whitebox-analysis",
+              "api/build-threat-model"
+            ]
+          },
+          {
+            "group": "System Architecture",
+            "pages": [
+              "api/system-analyzer",
+              "api/whitebox-analyzer"
+            ]
+          },
+          {
+            "group": "Threat Analyzers",
+            "pages": [
+              "api/stride-analyzer",
+              "api/spoofing-analyzer",
+              "api/tampering-analyzer",
+              "api/repudiation-analyzer",
+              "api/info-disclosure-analyzer",
+              "api/dos-analyzer",
+              "api/elevation-analyzer"
+            ]
+          },
+          {
+            "group": "LLM Integration",
+            "pages": [
+              "api/llm-config"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered threat detection using STRIDE methodology",
+    "Dual analysis modes: description-based and whitebox code analysis",
+    "Interactive visualization of components, data flows, and trust boundaries",
+    "Comprehensive threat reports with risk levels and mitigations",
+    "Support for multiple LLM providers (OpenAI and OpenRouter)",
+    "Parallel threat analysis for faster results"
+  ],
+  "publicApiSurface": [
+    "perform_textual_analysis(description, use_parallel, model)",
+    "perform_whitebox_analysis(code_dir, model)",
+    "build_threat_model(name, description, architecture, threats)",
+    "system_analyzer.get_system_architecture(description, model)",
+    "whitebox_analyzer.get_whitebox_architecture(code_dir)",
+    "stride_analyzer.analyze_threats(architecture, model)",
+    "stride_analyzer.analyze_threats_parallel(architecture, model)",
+    "spoofing_analyzer.analyze(architecture, model)",
+    "tampering_analyzer.analyze(architecture, model)",
+    "repudiation_analyzer.analyze(architecture, model)",
+    "info_disclosure_analyzer.analyze(architecture, model)",
+    "dos_analyzer.analyze(architecture, model)",
+    "elevation_analyzer.analyze(architecture, model)",
+    "llmConfig.get_llm_response(prompt, system_message, temperature, model)",
+    "llmConfig.getJSONResponseLLM(prompt, temperature, model)"
+  ]
+}
